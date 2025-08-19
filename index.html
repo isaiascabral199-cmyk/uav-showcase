@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UAV Showcase</title>
+  <link rel="preload" href="assets/placeholder.jpg" as="image">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <video id="bgVideo" class="bg-video" autoplay muted loop playsinline aria-hidden>
+    <!-- Replace with your video file in assets and update the src below -->
+    <source src="assets/flight.mp4" type="video/mp4">
+  </video>
+
+  <div class="page">
+    <header class="nav">
+      <div class="brand">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 13l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <strong id="uavName">Aquila X4</strong>
+      </div>
+      <div class="nav-actions">
+        <button id="toggleVideo" class="btn outline">Pause video</button>
+        <a id="cta" class="btn primary" href="mailto:you@example.com?subject=Aquila%20X4%20Demo%20Request">Request a demo flight</a>
+      </div>
+    </header>
+
+    <section class="hero card">
+      <h1 class="title">Aquila X4</h1>
+      <p class="subtitle">A modular, long‑range UAV for mapping & inspection</p>
+      <ul class="stats">
+        <li><span class="value">42 min</span><span class="label">Flight Time</span></li>
+        <li><span class="value">12 km</span><span class="label">Range</span></li>
+        <li><span class="value">72 km/h</span><span class="label">Top Speed</span></li>
+        <li><span class="value">1.2 kg</span><span class="label">Payload</span></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Built for real missions</h2>
+      <p>Field‑ready features that make launches quicker, data cleaner, and missions safer.</p>
+      <div class="grid four">
+        <article class="feature"><h3>Swappable Noses</h3><p>Quick‑change payload bay supports gimbal, LiDAR, or multispectral.</p></article>
+        <article class="feature"><h3>Autonomous Safety</h3><p>Geo‑fence, RTH, link‑loss handling, and parachute integration.</p></article>
+        <article class="feature"><h3>Smart Powertrain</h3><p>F7 flight controller + redundant power for clean sensor data.</p></article>
+        <article class="feature"><h3>Field‑Serviceable</h3><p>Modular carbon arms and labeled harnessing for quick repair.</p></article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Specifications</h2>
+      <div class="grid two specgrid">
+        <ul>
+          <li><span>Frame</span><strong>550mm carbon X</strong></li>
+          <li><span>Weight (AUW)</span><strong>3.9 kg</strong></li>
+          <li><span>Motors</span><strong>2806.5 1300KV</strong></li>
+          <li><span>ESC</span><strong>45A BLHeli_32</strong></li>
+        </ul>
+        <ul>
+          <li><span>Props</span><strong>9x5 tri‑blade</strong></li>
+          <li><span>Battery</span><strong>6S 6000mAh Li‑ion</strong></li>
+          <li><span>Controller</span><strong>ArduPilot 4.5 (F7)</strong></li>
+          <li><span>Link</span><strong>ELRS 868 MHz + Wi‑Fi</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Gallery</h2>
+      <div class="grid four gallery">
+        <img src="assets/placeholder.jpg" alt="UAV on launch pad">
+        <img src="assets/placeholder.jpg" alt="Payload bay detail">
+        <img src="assets/placeholder.jpg" alt="Carbon arm and motor detail">
+        <img src="assets/placeholder.jpg" alt="Aerial test flight">
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Build log</h2>
+      <ol class="timeline">
+        <li><span class="date">2025‑02‑12</span><span class="event">Airframe v2 complete — switched to carbon lock‑joints, shaved 180g.</span></li>
+        <li><span class="date">2025‑03‑20</span><span class="event">Powertrain tune — reduced vibrations, +7% hover efficiency.</span></li>
+        <li><span class="date">2025‑05‑08</span><span class="event">Payload swap test — 2‑min nose swap verified.</span></li>
+        <li><span class="date">2025‑07‑29</span><span class="event">BVLOS sim — redundant telemetry link validated in sandbox.</span></li>
+      </ol>
+    </section>
+
+    <section class="card darkcard">
+      <div class="cta-wrap">
+        <div>
+          <h2>Fly Aquila X4 with me</h2>
+          <p>Ready to see a mission? Send a message with your location and use‑case.</p>
+        </div>
+        <form class="contact" action="mailto:you@example.com" method="GET">
+          <label> Your name <input name="body" placeholder="Alex Builder" /></label>
+          <label> Message <textarea name="body" rows="3" placeholder="We need a coastal mapping flight in October…"></textarea></label>
+          <button class="btn solid" type="submit">Send inquiry</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>© <span id="year"></span> Aquila X4. Built by you.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
